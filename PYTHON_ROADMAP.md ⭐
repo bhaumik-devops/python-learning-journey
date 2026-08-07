@@ -1,0 +1,178 @@
+# Python Learning Journey Roadmap
+
+## Module 1 - Introduction
+
+- What is Python?
+- Python Installation
+- VS Code Setup
+- Python Interpreter
+- First Python Program
+- Comments
+- Input & Output
+
+---
+
+## Module 2 - Variables & Data Types
+
+- Variables
+- Naming Rules
+- int
+- float
+- string
+- bool
+- type()
+
+---
+
+## Module 3 - Operators
+
+- Arithmetic
+- Comparison
+- Logical
+- Assignment
+- Identity
+- Membership
+- Bitwise
+
+---
+
+## Module 4 - Strings
+
+- String Basics
+- Indexing
+- Slicing
+- Methods
+- f-Strings
+- Formatting
+
+---
+
+## Module 5 - Conditional Statements
+
+- if
+- else
+- elif
+- Nested if
+
+---
+
+## Module 6 - Loops
+
+- for
+- while
+- break
+- continue
+- pass
+- range()
+
+---
+
+## Module 7 - Functions
+
+- def
+- Parameters
+- Arguments
+- Return
+- Lambda
+- Recursion
+
+---
+
+## Module 8 - Collections
+
+- List
+- Tuple
+- Set
+- Dictionary
+
+---
+
+## Module 9 - File Handling
+
+- Read
+- Write
+- Append
+- CSV
+- JSON
+
+---
+
+## Module 10 - Exception Handling
+
+- try
+- except
+- finally
+- raise
+
+---
+
+## Module 11 - Modules & Packages
+
+- import
+- from
+- pip
+- Virtual Environment
+
+---
+
+## Module 12 - OOP
+
+- Class
+- Object
+- Constructor
+- Inheritance
+- Polymorphism
+- Encapsulation
+
+---
+
+## Module 13 - Regular Expressions
+
+- re module
+- Pattern Matching
+
+---
+
+## Module 14 - Date & Time
+
+- datetime
+- time
+- timedelta
+
+---
+
+## Module 15 - Automation
+
+- File Automation
+- Folder Automation
+- Rename Files
+- Log Parser
+
+---
+
+## Module 16 - APIs
+
+- requests
+- REST API
+- JSON Response
+
+---
+
+## Module 17 - Python for DevOps
+
+- Linux Automation
+- SSH
+- Process Management
+- Cron Jobs
+- Log Monitoring
+- Backup Scripts
+
+---
+
+## Module 18 - Cloud & DevOps Automation
+
+- AWS Boto3
+- Docker SDK
+- Kubernetes Python Client
+- Jenkins API
+- Terraform Automation
