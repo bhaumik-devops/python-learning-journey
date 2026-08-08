@@ -10,8 +10,6 @@
 - Comments
 - Input & Output
 
----
-
 ## Module 2 - Variables & Data Types
 
 - Variables
@@ -22,30 +20,24 @@
 - bool
 - type()
 
----
-
 ## Module 3 - Operators
 
-- Arithmetic
-- Comparison
-- Logical
-- Assignment
-- Identity
-- Membership
-- Bitwise
-
----
+- Arithmetic Operators
+- Comparison Operators
+- Logical Operators
+- Assignment Operators
+- Identity Operators
+- Membership Operators
+- Bitwise Operators
 
 ## Module 4 - Strings
 
 - String Basics
 - Indexing
 - Slicing
-- Methods
+- String Methods
 - f-Strings
-- Formatting
-
----
+- String Formatting
 
 ## Module 5 - Conditional Statements
 
@@ -54,18 +46,14 @@
 - elif
 - Nested if
 
----
-
 ## Module 6 - Loops
 
-- for
-- while
+- for Loop
+- while Loop
 - break
 - continue
 - pass
 - range()
-
----
 
 ## Module 7 - Functions
 
@@ -73,29 +61,23 @@
 - Parameters
 - Arguments
 - Return
-- Lambda
+- Lambda Functions
 - Recursion
-
----
 
 ## Module 8 - Collections
 
-- List
-- Tuple
-- Set
-- Dictionary
-
----
+- Lists
+- Tuples
+- Sets
+- Dictionaries
 
 ## Module 9 - File Handling
 
-- Read
-- Write
-- Append
-- CSV
-- JSON
-
----
+- Reading Files
+- Writing Files
+- Appending Files
+- CSV Files
+- JSON Files
 
 ## Module 10 - Exception Handling
 
@@ -104,34 +86,29 @@
 - finally
 - raise
 
----
-
 ## Module 11 - Modules & Packages
 
 - import
 - from
 - pip
 - Virtual Environment
+- Python Packages
 
----
+## Module 12 - Object-Oriented Programming
 
-## Module 12 - OOP
-
-- Class
-- Object
-- Constructor
+- Classes
+- Objects
+- Constructors
 - Inheritance
 - Polymorphism
 - Encapsulation
 
----
-
 ## Module 13 - Regular Expressions
 
-- re module
+- re Module
 - Pattern Matching
-
----
+- Searching Text
+- Extracting Data
 
 ## Module 14 - Date & Time
 
@@ -139,40 +116,61 @@
 - time
 - timedelta
 
----
-
-## Module 15 - Automation
+## Module 15 - Python Automation
 
 - File Automation
 - Folder Automation
 - Rename Files
+- File Organizer
 - Log Parser
-
----
 
 ## Module 16 - APIs
 
 - requests
 - REST API
+- HTTP Methods
 - JSON Response
-
----
+- API Authentication
 
 ## Module 17 - Python for DevOps
 
 - Linux Automation
-- SSH
+- SSH Automation
 - Process Management
-- Cron Jobs
 - Log Monitoring
 - Backup Scripts
-
----
+- System Health Check Scripts
+- Cron Job Automation
 
 ## Module 18 - Cloud & DevOps Automation
 
-- AWS Boto3
-- Docker SDK
+- AWS Automation with Boto3
+- S3 Automation
+- EC2 Automation
+- Docker Automation
 - Kubernetes Python Client
 - Jenkins API
 - Terraform Automation
+
+## Projects
+
+### Python Mini Projects
+
+- Calculator
+- Number Guessing Game
+- Password Generator
+- File Organizer
+- Expense Tracker
+
+### DevOps Automation Projects
+
+- Linux Health Check Script
+- Disk Usage Monitor
+- Memory Usage Monitor
+- Log Analyzer
+- Automatic Backup Script
+- AWS EC2 Start/Stop Script
+- S3 Upload Script
+- Docker Container Monitor
+- Kubernetes Pod Status Checker
+- Jenkins Job Trigger Script
